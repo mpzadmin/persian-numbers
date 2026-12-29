@@ -1,0 +1,16 @@
+[package]
+name = "persian-numbers"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Masoud PourZahmatkesh <mpzadmin@gmail.com>"]
+description = "Converts whole numbers to Persian words and back, as cardinals and ordinals"
+repository = "https://github.com/mpzadmin/persian-numbers"
+license = "MIT OR Apache-2.0"
+keywords = ["persian", "farsi", "numbers", "words", "ordinal"]
+categories = ["internationalization", "parser-implementations", "no-std"]
+exclude = ["/.github", "/cross-check"]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"

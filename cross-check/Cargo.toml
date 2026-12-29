@@ -1,0 +1,13 @@
+[package]
+name = "cross-check"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+parsitext = "=0.1.3"
+persian-numbers = { path = ".." }
+
+# Keeps this crate and its dependencies out of the library.
+[workspace]
